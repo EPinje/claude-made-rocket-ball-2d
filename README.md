@@ -1,6 +1,6 @@
 # Rocket Ball 2D
 
-> Built entirely by Claude (Anthropic) at the request of [@EPinje](https://github.com/EPinje).
+> Built by Claude (Anthropic). The idea and direction came from @EPinje.
 
 A side-view car-soccer match under stadium floodlights. Drive, jump, flip and boost to knock the ball into the bot's goal before the 3-minute clock runs out. If it's a tie, the next goal wins.
 
